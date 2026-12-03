@@ -5,6 +5,15 @@
 Define LLM agent tools **once with zod** and get both halves of tool use right: the JSON Schema you send to the model
 and a safe executor for the calls it sends back.
 
+## Install
+
+```bash
+npm i github:forjoa/agent-tools
+```
+
+Ships TypeScript sources (`exports` points at `src/index.ts`), which Vite, Next.js, Expo/Metro, tsx and Bun compile
+directly. Try it in the [playground](https://llm-toolkit-playground.vercel.app).
+
 ```ts
 import { z } from "zod";
 import { defineTool, runToolCalls, toSpecs } from "agent-tools";
