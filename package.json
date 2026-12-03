@@ -1,0 +1,20 @@
+{
+  "name": "agent-tools",
+  "version": "0.1.0",
+  "description": "Define LLM agent tools once with zod: JSON Schema for the API, validated inputs, timeouts and tool_result-shaped errors",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
